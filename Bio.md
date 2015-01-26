@@ -12,4 +12,5 @@ My Bio
 
 ## Experience
 
+1. Dorian Photography Studio: Photo Lab Technician, Xerox Technician, Timestone Operator
 
